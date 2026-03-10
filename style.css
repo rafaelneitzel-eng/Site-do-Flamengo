@@ -1,0 +1,143 @@
+body {
+    margin: 0px;
+    padding: 0px;
+    background-color: rgb(180, 0, 0);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+#icon {
+    width: 62px;
+}
+
+#links {
+    padding-right: 10px;
+}
+
+#navbar {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgb(119, 26, 26);
+    color: rgb(255, 255, 255);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.noticias {
+    display: flex;
+    text-align: center;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    background-color: rgba(255, 0, 0, 0.411);
+    padding: 6px;
+    margin: 40px;
+    border-radius: 40px;
+}
+
+.noticia {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(255, 255, 255);
+    background-color: rgb(255, 0, 0);
+    border: 8px solid rgb(0, 0, 0);
+    border-radius: 20px;
+}
+
+.img_noticia {
+    width: 300px;
+    height: 200px;
+}
+.img_jogador {
+    width: 50px;
+    height: 50px;
+}
+
+.pl_box {
+    height: 100px;
+    width: 75px;
+    margin: 40px auto;
+    padding: 15px;
+    border: 4px solid white;
+    background-color: rgb(255, 0, 0);
+    color: white;
+}
+
+footer {
+    background-color: rgb(119, 26, 2);
+    padding: 10px;
+    text-align: center;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.barra-sticky{
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    background-color: rgb(90, 36, 36);
+    color: rgb(255, 255, 255);
+    padding: 12px;
+    font-weight: bold;
+    text-align: center;
+    border-bottom: 4px solid rgb(0, 0, 0);
+}
+
+.posicao {
+    margin: 40px;
+    padding: 20px;
+    border-radius: 40px;
+    background-color: rgb(255, 0, 0, 0.411);
+    text-align: center;
+    color: white;
+}
+
+.pos-box {
+    width: 420px;
+    margin: 20px auto;
+    padding: 15px;
+    border: 4px solid white;
+    background-color: rgb(255, 0, 0);
+    color: white;
+}
+
+.pos-static{
+    position: static;
+    top: 40px;
+    left: 30px;
+}
+
+.pos-relative {
+    position: relative;
+    top: 0px;
+    left: 30px;
+    background-color: rgb(255, 221, 0);
+    color: rgb(255, 0, 0);
+}
+
+.pai {
+    width: 520px;
+    height: 160px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 20px;
+    border: 4px solid white;
+    background-color: rgb(255, 0, 0);
+    position: relative;
+    color: white;
+    font-weight: bold;
+}
+
+.filho {
+    position: absolute;
+    right: 15px;
+    bottom: 15px;
+    padding: 8px 12px;
+    background-color: darkred;
+    color: rgb(255, 174, 174);
+    border: 3px solid rgb(0, 0, 0);
+    border-radius: 20px;
+}
+
+.jogadores{
+    display: flex;
+    flex-wrap: wrap;
+}
